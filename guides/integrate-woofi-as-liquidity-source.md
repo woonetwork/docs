@@ -40,6 +40,8 @@ Monad - [0xAeE024fAA57C4DB20ac0666a1D5297d5F1c95AfE](https://monadvision.com/add
 
 Robinhood - [0xAeE024fAA57C4DB20ac0666a1D5297d5F1c95AfE](https://robinhoodchain.blockscout.com/address/0xAeE024fAA57C4DB20ac0666a1D5297d5F1c95AfE)
 
+X Layer - [0xd84a36394cBd4E3C4102697D8Ba880b4b181D6bb](https://web3.okx.com/xlayer/address/0xd84a36394cBd4E3C4102697D8Ba880b4b181D6bb)
+
 ## Integrate WOOFi as a liquidity source
 
 When integrating WOOFi as a liquidity source, you can either interact with `WooRouterV2.sol` or `WooPPV2.sol`.
@@ -50,7 +52,7 @@ The straightforward way is interacting with `WooRouterV2.sol` contract which pro
 
 #### Contract addresses:
 
-* Same address across Arbitrum, Avalanche, BSC, Optimism, Polygon PoS, Linea, Base, Mantle, Sonic, HyperEVM, Monad, Robinhood: `0x4c4AF8DBc524681930a27b2F1Af5bcC8062E6fB7`
+* Same address across Arbitrum, Avalanche, BSC, Optimism, Polygon PoS, Linea, Base, Mantle, Sonic, HyperEVM, Monad, Robinhood, X Layer: `0x4c4AF8DBc524681930a27b2F1Af5bcC8062E6fB7`
 * zkSync: `0x09873bfECA34F1Acd0a7e55cDA591f05d8a75369`
 
 **Interface**
@@ -140,7 +142,7 @@ Another way is to integrate directly with `WooPPV2.sol`. This approach is slight
 
 #### Contract addresses:
 
-* Same address across Arbitrum, Avalanche, BSC, Optimism, Polygon PoS, Linea, Base, Mantle, Sonic, HyperEVM, Monad, Robinhood: `0x5520385bFcf07Ec87C4c53A7d8d65595Dff69FA4`
+* Same address across Arbitrum, Avalanche, BSC, Optimism, Polygon PoS, Linea, Base, Mantle, Sonic, HyperEVM, Monad, Robinhood, X Layer: `0x5520385bFcf07Ec87C4c53A7d8d65595Dff69FA4`
 * zkSync Era: `0xE656d70bc3550e3EEE9dE7dC79367A44Fd13d975`
 
 #### Interface

@@ -33,6 +33,7 @@
   * [zkSync Era](references/readme/zksync-era.md)
   * [HyperEVM](references/readme/hyperevm.md)
   * [Monad](references/readme/monad.md)
+  * [X Layer](references/readme/x-layer.md)
 * [Data APIs](references/apis/README.md)
   * [Swap](references/apis/swap.md)
   * [Earn & Stake](references/apis/earn-and-stake.md)
